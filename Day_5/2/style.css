@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  text-align: center;
+  color: white;
+}
+
+.container {
+  display: grid;
+  gap: 5px;
+  padding: 10px;
+}
+
+/* Shared Styles */
+.header { background: #0b1224; }
+.menu   { background: #ec3c4b; }
+.hero   { background: #5894d2; }
+.main   { background: #1b2a3b; }
+.banner { background: #f4ce61; color: black; }
+.extra  { background: #46b48d; }
+.image  { background: #c5e4e7; color: black; }
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "menu"
+      "hero"
+      "main"
+      "banner"
+      "extra"
+      "image";
+  }
+
+  .header { grid-area: header; height: 50px; }
+  .menu   { grid-area: menu; height: 50px; }
+  .hero   { grid-area: hero; height: 100px; }
+  .main   { grid-area: main; height: 100px; }
+  .banner { grid-area: banner; height: 60px; }
+  .extra  { grid-area: extra; height: 60px; }
+  .image  { grid-area: image; height: 60px; }
+}
+
+/* TABLET */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+      "header header"
+      "hero hero"
+      "menu main"
+      "menu banner"
+      "extra image";
+  }
+
+  .header { grid-area: header; height: 50px; }
+  .hero   { grid-area: hero; height: 120px; }
+  .menu   { grid-area: menu; }
+  .main   { grid-area: main; }
+  .banner { grid-area: banner; height: 60px; }
+  .extra  { grid-area: extra; height: 60px; }
+  .image  { grid-area: image; height: 60px; }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+  .container {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+      "header menu menu"
+      "hero hero hero"
+      "main main image"
+      "main main extra"
+      "banner banner banner";
+  }
+
+  .header { grid-area: header; height: 50px; }
+  .menu   { grid-area: menu; height: 50px; }
+  .hero   { grid-area: hero; height: 150px; }
+  .main   { grid-area: main; height: 120px; }
+  .banner { grid-area: banner; height: 60px; }
+  .extra  { grid-area: extra; height: 60px; }
+  .image  { grid-area: image; height: 60px; }
+}

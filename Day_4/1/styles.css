@@ -1,0 +1,95 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e9f1ff;
+}
+
+/* Topbar */
+.topbar {
+  background-color: #4a90e2;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.topbar a {
+  color: white;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+/* Header */
+.header {
+  background-color: #dceeff;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subscribe {
+  color: #4a90e2;
+  font-weight: bold;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #444;
+  text-align: center;
+  flex: 1;
+}
+
+.social-icons {
+  color: #4a90e2;
+  font-size: 20px;
+}
+
+/* Layout bằng flex */
+.grid-wrapper {
+  margin: 30px auto;
+  width: 500px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.row-top {
+  justify-content: space-between;
+}
+
+.item {
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #444;
+}
+
+.item1 { background-color: #ffd180; }
+.item2 { background-color: #f48fb1; }
+.item3 { background-color: #90caf9; }
+.item4 { background-color: #b3e5fc; }
+.item5 { background-color: #d1c4e9; }
+
+/* Footer */
+.footer {
+  background-color: #4a90e2;
+  height: 60px;
+  margin-top: 40px;
+}
